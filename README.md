@@ -1,61 +1,67 @@
 <div align="center">
 
-  # Shubham Kumar
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=720&lines=Hi%2C+I'm+Shubham+Kumar+%F0%9F%91%8B;Software+Engineer;Angular+%7C+React+%7C+WordPress+%7C+PHP;Building+the+web%2C+one+solution+at+a+time" alt="Typing introduction" />
 
-  **Software Engineer | Angular & React | WordPress & PHP**
+<br/>
 
-  [![Portfolio](https://img.shields.io/badge/Portfolio-vikral.netlify.app-111827?style=for-the-badge&logo=google-chrome&logoColor=white)](https://vikral.netlify.app/)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-vikral-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vikral)
-  [![Instagram](https://img.shields.io/badge/Instagram-@vikral_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/vikral_)
-  [![X](https://img.shields.io/badge/X-@iamvikral-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iamvikral)
-  [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikralshubham1@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=google-chrome&logoColor=58A6FF)](https://vikral.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vikral)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/vikral_)
+[![X](https://img.shields.io/badge/X-111111?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iamvikral)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikralshubham1@gmail.com)
 
 </div>
 
 ---
 
-## About Me
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
 
-Software Engineer with **5+ years of experience** building, maintaining, and improving websites and web applications.
+> Software Engineer with **5+ years of experience** creating reliable, fast, and maintainable web experiences.
 
-I specialize in WordPress custom theme and plugin development, WooCommerce, ACF Pro, PHP, JavaScript, Angular, React, and MySQL. I enjoy creating maintainable content systems, reusable frontend components, REST API integrations, and fast, responsive interfaces.
+I specialize in **WordPress theme and plugin development**, **WooCommerce**, **ACF Pro**, **PHP**, **JavaScript**, **Angular**, **React**, and **MySQL**. From custom CMS solutions to reusable frontend components and REST API integrations, I focus on clean code and practical business outcomes.
 
-- Creator of **3 WordPress plugins** published on WordPress.org
-- Experienced across custom CMS development and modern frontend applications
-- Focused on performance, security, SEO, accessibility, and clean maintainable code
-- Comfortable collaborating with engineering, design, content, and QA teams
-
----
-
-## Tech Stack
-
-### WordPress & CMS
-
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
-![Drupal](https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
-
-### Languages & Frameworks
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Tools & Practices
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-0A7E8C?style=for-the-badge&logo=fastapi&logoColor=white)
-![Responsive Design](https://img.shields.io/badge/Responsive-Design-7C3AED?style=for-the-badge)
+```text
+Creator of 3 WordPress plugins published on WordPress.org
+Working with modern frontend and legacy web platforms
+Focused on performance, security, SEO, and responsive design
+Collaborating across engineering, design, content, and QA
+```
 
 ---
 
-## Experience
+## 🛠️ Technology
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=wordpress,php,js,angular,react,mysql,html,css,git,jira,drupal&perline=6" alt="Technology skills" />
+</a>
+
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=flat-square&logo=woocommerce&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ACF_Pro-2C3E50?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Gutenberg-191E23?style=flat-square&logo=wordpress&logoColor=white"/>
+  <img src="https://img.shields.io/badge/REST_API-0A7E8C?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SEO-4285F4?style=flat-square&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Responsive_Web-7C3AED?style=flat-square"/>
+</p>
+
+---
+
+## 💼 Experience
+
+```mermaid
+timeline
+    title Professional Journey
+    2021 - 2023 : Web Developer
+                 : BlueRose Publishers
+    2023 : Software Engineer
+         : JavaR&D
+    2023 - Present : Software Engineer
+                   : RxLogix
+```
 
 | Role | Organization | Period |
 | :-- | :-- | :-- |
@@ -65,7 +71,32 @@ I specialize in WordPress custom theme and plugin development, WooCommerce, ACF 
 
 ---
 
-## Education
+## 📊 GitHub Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vikral&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img src="https://github-readme-stats.vercel.app/api?username=vikral&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=vikral&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=vikral&theme=default&hide_border=true" alt="GitHub contribution streak" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vikral&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikral&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top languages" />
+</picture>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vikral&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+
+</div>
+
+---
+
+## 🎓 Education
 
 - **B.Tech** - Mangalmay Institute of Engineering and Technology
 - **Advanced Diploma in Computer Applications** - Awadh Computer Study Center
@@ -74,6 +105,12 @@ I specialize in WordPress custom theme and plugin development, WooCommerce, ACF 
 
 <div align="center">
 
-  **Open to learning, collaboration, and meaningful web projects**
+### Let's build something useful
+
+<a href="https://vikral.netlify.app/">`Portfolio`</a>
+<a href="https://linkedin.com/in/vikral">`LinkedIn`</a>
+<a href="mailto:vikralshubham1@gmail.com">`Email`</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:111827,100:58A6FF" alt="Footer decoration" />
 
 </div>
