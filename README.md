@@ -71,28 +71,28 @@ timeline
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vikral&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img src="https://github-readme-stats.vercel.app/api?username=vikral&show_icons=true&include_all_commits=true&count_private=true&theme=default&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com?user=vikral&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=vikral&theme=default&hide_border=true" alt="GitHub contribution streak" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vikral&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikral&layout=compact&theme=default&hide_border=true&langs_count=8" alt="Top languages" />
-</picture>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vikral&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+[![Repositories](https://img.shields.io/badge/Repositories-13-58A6FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vikral?tab=repositories)
+[![Followers](https://img.shields.io/github/followers/vikral?style=for-the-badge&logo=github&label=Followers&color=58A6FF&labelColor=111827)](https://github.com/vikral?tab=followers)
+[![Stars](https://img.shields.io/github/stars/vikral?style=for-the-badge&logo=github&label=Stars&color=F0A500&labelColor=111827)](https://github.com/vikral?tab=repositories)
 
 </div>
+
+<table>
+  <tr>
+    <td width="50%">
+      <strong>Profile activity</strong><br/><br/>
+      Explore contributions, repositories, pull requests, and open-source activity directly on my GitHub profile.
+    </td>
+    <td width="50%">
+      <strong>Work focus</strong><br/><br/>
+      WordPress platforms, custom plugins, Angular applications, React interfaces, WooCommerce, and API integrations.
+    </td>
+  </tr>
+</table>
 
 ---
 
