@@ -18,7 +18,6 @@
 ![Plugins](https://img.shields.io/badge/WordPress.org_plugins-3-58A6FF?style=flat-square&labelColor=111827)
 ![Repos](https://img.shields.io/badge/Repositories-13-58A6FF?style=flat-square&labelColor=111827)
 [![Followers](https://img.shields.io/github/followers/vikral?style=flat-square&label=Followers&color=58A6FF&labelColor=111827)](https://github.com/vikral?tab=followers)
-[![Stars](https://img.shields.io/github/stars/vikral?style=flat-square&label=Stars&color=F0A500&labelColor=111827)](https://github.com/vikral?tab=repositories)
 
 </div>
 
@@ -139,11 +138,6 @@ timeline
 ## 📊 GitHub
 
 <div align="center">
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=vikral&show_icons=true&hide_border=true&bg_color=0B0F17&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" alt="GitHub stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vikral&layout=compact&hide_border=true&bg_color=0B0F17&title_color=58A6FF&text_color=C9D1D9" alt="Top languages" />
-
-<br/>
 
 <img src="https://streak-stats.demolab.com?user=vikral&hide_border=true&background=0B0F17&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" />
 
